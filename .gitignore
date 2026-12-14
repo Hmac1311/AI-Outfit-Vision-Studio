@@ -9,3 +9,7 @@ venv/
 .venv/
 # Generated test images
 cloudflare_test.png
+
+# Antigravity conversation logs - private
+AI_Outfit_Vision_Studio_Prompt_Log.md
+*_Prompt_Log.md
